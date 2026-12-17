@@ -10,7 +10,7 @@ fills in defaults so it starts with zero configuration, and then `exec`s the rea
 (it runs as PID 1, as the non-root `authorizer` user, uid 1000).
 
 ```
-docker.io/lakhansamani/authorizer-oneclick:2.4.8    # Authorizer base version
+docker.io/lakhansamani/authorizer-oneclick:<version>  # Authorizer base version
 docker.io/lakhansamani/authorizer-oneclick:latest
 docker.io/lakhansamani/authorizer-oneclick:sha-<git sha>
 ```
@@ -138,7 +138,7 @@ See the [Authorizer docs](https://docs.authorizer.dev) for every option.
 ## Development
 
 ```sh
-docker build -t authorizer-oneclick:dev .                 # or --build-arg AUTHORIZER_VERSION=2.4.9
+docker build -t authorizer-oneclick:dev .                 # or --build-arg AUTHORIZER_VERSION=<version>
 ./scripts/smoke.sh authorizer-oneclick:dev               # zero env, restart, explicit secrets
 ```
 
